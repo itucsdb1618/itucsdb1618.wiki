@@ -1,2 +1,2 @@
 # Milestone 2
-itucsdb1618/static/milestone2_ss.jpg
+![Modified page screenshot.](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/milestone2_ss.jpg)

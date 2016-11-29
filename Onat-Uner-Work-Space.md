@@ -19,3 +19,6 @@ Hypes table after using the DELETE operation on the Hype with the Hype ID 152.
 
 ![](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/hype_select_MS4.png)
 Hypes table after using the SELECT operation on the Hype with the Hype ID 122.
+
+# Milestone 5
+![Modified page screenshot.](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/Hypes_MileStone5.png)

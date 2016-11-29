@@ -18,3 +18,12 @@ After delete operation example
 Update operation example
 ![](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/7_after_update_operation_for_milestone_4.png?raw=true)
 After update operation example
+
+# Milestone 5
+
+![](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/5-0-add_hype.png?raw=true)
+![](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/5-1-add_attachment.png?raw=true)
+![](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/5-2-all_attachments.png?raw=true)
+![](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/5-3-update_attachment.png?raw=true)
+![](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/5-4-after_update_before_delete.png?raw=true)
+![](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/5-5-after_delete.png?raw=true)

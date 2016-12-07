@@ -19,7 +19,7 @@ After Update Operation
 ![](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/after_delete_operation.png?raw=true)
 After Delete Operation
 
-# Milestone 4
+# Milestone 5
 ![](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/Ekran%20Resmi%202016-11-29%2017.01.15.png?raw=true)
 
 ![](https://github.com/itucsdb1618/itucsdb1618/blob/master/static/Ekran%20Resmi%202016-11-29%2017.01.36.png?raw=true)
